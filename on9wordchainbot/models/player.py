@@ -10,7 +10,8 @@ class Player:
         "_username", "_name", "user_id", "is_vp", "word_count", "letter_count", "longest_word", "score"
     )
 
-    def __init__(self, user: types.User) -> None:
+    def __init__(self, user: types.User | types.BotFullInfo) -> None:
+        # getMe returns BotFullInfo since aiogram 3.3x; only id/username/full_name are used.
         self._username = user.username
         self._name = user.full_name
         self.user_id = user.id
