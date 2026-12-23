@@ -13,7 +13,7 @@ aiogram v3 and extended with a database-backed admin and group-authorization sys
 ## Installation
 
 ### Requirements
-Python 3.10+ \
+Python 3.11+ (pillow 13, matplotlib 3.11 and aiogram 3.34 need it) \
 PostgreSQL 11+ \
 2 Telegram bots
 
