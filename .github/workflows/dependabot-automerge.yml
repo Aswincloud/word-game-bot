@@ -27,3 +27,5 @@ jobs:
       id-token: write
     # @main on purpose: token-broker only trusts this file on .github's main.
     uses: Aswincloud/.github/.github/workflows/dependabot-merge.yml@main # zizmor: ignore[unpinned-uses]
+
+# gate test 2 (will be closed, not merged)
